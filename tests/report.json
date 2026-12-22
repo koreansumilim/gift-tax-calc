@@ -1,0 +1,493 @@
+{
+  "tool": "gift-tax-calc",
+  "date": "2026-12-23",
+  "passed": 80,
+  "total": 80,
+  "failed": [],
+  "results": [
+    {
+      "id": "static.files",
+      "name": "핵심 파일 존재",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.title",
+      "name": "title에 주제·브랜드 포함",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.description",
+      "name": "meta description 포함",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.keywords",
+      "name": "meta keywords 포함",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.canonical",
+      "name": "canonical = 배포 URL",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.og",
+      "name": "OG title/description/url/image/type/locale ko_KR",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.twitter",
+      "name": "twitter summary_large_image",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.verify_meta",
+      "name": "google-site-verification meta tag",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.robots_txt",
+      "name": "robots.txt Allow + Sitemap",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.sitemap",
+      "name": "sitemap.xml loc + lastmod 2026-12-23",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "content.sources",
+      "name": "공식 출처 링크(국세청·국가법령정보센터·홈택스) 포함",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "content.disclaimer",
+      "name": "면책·참고용 모의계산 문구 포함",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "content.2027law",
+      "name": "2027년 개정(법률 제22150호) 반영 문구",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "jsonld.faq_count",
+      "name": "JSON-LD FAQPage 10문항",
+      "ok": true,
+      "detail": "10"
+    },
+    {
+      "id": "jsonld.webapp",
+      "name": "JSON-LD WebApplication",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "jsonld.faq_match",
+      "name": "JSON-LD FAQ 10문항이 화면 summary/답변과 완전 일치",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "html.no_coupang_enabled",
+      "name": "기본 config: 쿠팡 슬롯 비활성·빈 URL",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "ui.gift_default_now",
+      "name": "기본(성인 5,000만) 증여세 0원",
+      "ok": true,
+      "detail": "0원"
+    },
+    {
+      "id": "ui.gift_default_badge",
+      "name": "기본 배지: 증여세 없음",
+      "ok": true,
+      "detail": "증여세 없음 · 공제 한도 이내"
+    },
+    {
+      "id": "ui.gift_default_remain",
+      "name": "기본 남은 한도 1억원",
+      "ok": true,
+      "detail": "100,000,000원"
+    },
+    {
+      "id": "ui.step1_visible",
+      "name": "스텝 1(관계) 표시, 스텝 2 숨김",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "ui.step2_visible",
+      "name": "다음 버튼 → 스텝 2(금액) 표시",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "ui.step3_visible",
+      "name": "다음 버튼 → 스텝 3(공제·신고) 표시",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "ui.gift_2eok_marriage",
+      "name": "성인 자녀 2억원 + 혼인 공제 → 4,850,000원",
+      "ok": true,
+      "detail": "4,850,000원"
+    },
+    {
+      "id": "ui.gift_2eok_badge",
+      "name": "배지: 증여세 과세 · 2.43% 실효",
+      "ok": true,
+      "detail": "증여세 과세 · 2.43% 실효"
+    },
+    {
+      "id": "ui.gift_2eok_taxbase",
+      "name": "과세표준 50,000,000원",
+      "ok": true,
+      "detail": "50,000,000원"
+    },
+    {
+      "id": "ui.gift_2eok_basic",
+      "name": "기본공제 −50,000,000원",
+      "ok": true,
+      "detail": "−50,000,000원"
+    },
+    {
+      "id": "ui.gift_2eok_marriage_ded",
+      "name": "혼인·출산 공제 −100,000,000원",
+      "ok": true,
+      "detail": "−100,000,000원"
+    },
+    {
+      "id": "ui.gift_2eok_calc_credit_add",
+      "name": "산출 5,000,000 / 신고공제 −150,000 / 추가 4,850,000",
+      "ok": true,
+      "detail": "5,000,000원 / −150,000원 / 4,850,000원"
+    },
+    {
+      "id": "ui.gift_10y_prev_row",
+      "name": "10년 합산 시 이전 기납부세액 행 표시",
+      "ok": true,
+      "detail": "−4,850,000원"
+    },
+    {
+      "id": "ui.gift_10y_add",
+      "name": "10년 합산: 추가 납부 0원 (이미 낸 세액 차감)",
+      "ok": true,
+      "detail": "0원"
+    },
+    {
+      "id": "ui.gift_spouse_7eok",
+      "name": "배우자 7억원 → 9,700,000원",
+      "ok": true,
+      "detail": "9,700,000원"
+    },
+    {
+      "id": "ui.gift_spouse_remain0",
+      "name": "배우자 7억 공제 후 남은 한도 0원",
+      "ok": true,
+      "detail": "0원"
+    },
+    {
+      "id": "ui.gift_minor_birth",
+      "name": "미성년 1억원 + 출산 공제 → 0원",
+      "ok": true,
+      "detail": "0원"
+    },
+    {
+      "id": "ui.gift_other_2000",
+      "name": "기타 친족 2,000만원 → 970,000원",
+      "ok": true,
+      "detail": "970,000원"
+    },
+    {
+      "id": "ui.gift_no_selfreport",
+      "name": "자진신고 미체크 → 5,000,000원",
+      "ok": true,
+      "detail": "5,000,000원"
+    },
+    {
+      "id": "model.gift_js_vs_python",
+      "name": "증여세 JS = Python 독립모델 (9개 케이스)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "ui.inherit_tab_visible",
+      "name": "상속세 탭 전환 → 상속 패널·결과 표시",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "ui.inherit_default",
+      "name": "기본(10억·배우자·자녀1) 상속세 0원",
+      "ok": true,
+      "detail": "0원"
+    },
+    {
+      "id": "ui.inherit_default_badge",
+      "name": "기본 배지: 상속세 없음",
+      "ok": true,
+      "detail": "상속세 없음 · 공제 한도 이내"
+    },
+    {
+      "id": "ui.inherit_default_remain",
+      "name": "기본 공제 합계 10억원",
+      "ok": true,
+      "detail": "1,000,000,000원"
+    },
+    {
+      "id": "ui.inherit_case",
+      "name": "20억·배우자 5억·자녀2·순금융 3억 → 215,340,000원",
+      "ok": true,
+      "detail": "215,340,000원"
+    },
+    {
+      "id": "ui.inherit_case_breakdown",
+      "name": "과세표준 940,000,000원 · 공제 1,060,000,000원 · 금융공제 −60,000,000원",
+      "ok": true,
+      "detail": "940,000,000원 / 1,060,000,000원 / −60,000,000원"
+    },
+    {
+      "id": "ui.inherit_no_spouse",
+      "name": "배우자 해제 시 세액 재계산",
+      "ok": true,
+      "detail": "403,520,000원"
+    },
+    {
+      "id": "model.inh_js_vs_python",
+      "name": "상속세 JS = Python 독립모델 (4개 케이스)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "ui.limits_tab",
+      "name": "한도·세율표 탭 표시",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "ui.limits_text",
+      "name": "한도표에 배우자 6억원·혼인출산 1억원·일괄공제 5억원 포함",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.default_kit_on",
+      "name": "기본: AI 진단기 배너 활성",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.default_kit_url",
+      "name": "AI 진단기 링크/rel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.default_mid_off",
+      "name": "기본: 쿠팡 중간 슬롯 비활성",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.default_bottom_off",
+      "name": "기본: 쿠팡 하단 슬롯 비활성",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "desktop.console",
+      "name": "데스크톱 콘솔 에러 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "desktop.pageerror",
+      "name": "데스크톱 페이지 예외 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "desktop.external_requests",
+      "name": "데스크톱 외부 네트워크 요청 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "desktop.failed_requests",
+      "name": "데스크톱 리소스 실패 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "mobile.overflow.initial",
+      "name": "모바일 390 가로 스크롤 없음 (initial)",
+      "ok": true,
+      "detail": "{'docScrollWidth': 390, 'innerWidth': 390, 'offenders': []}"
+    },
+    {
+      "id": "mobile.overflow.gift_result",
+      "name": "모바일 390 가로 스크롤 없음 (gift_result)",
+      "ok": true,
+      "detail": "{'docScrollWidth': 390, 'innerWidth': 390, 'offenders': []}"
+    },
+    {
+      "id": "mobile.overflow.inherit_tab",
+      "name": "모바일 390 가로 스크롤 없음 (inherit_tab)",
+      "ok": true,
+      "detail": "{'docScrollWidth': 390, 'innerWidth': 390, 'offenders': []}"
+    },
+    {
+      "id": "mobile.overflow.limits_tab",
+      "name": "모바일 390 가로 스크롤 없음 (limits_tab)",
+      "ok": true,
+      "detail": "{'docScrollWidth': 390, 'innerWidth': 390, 'offenders': []}"
+    },
+    {
+      "id": "mobile.overflow.faq_open",
+      "name": "모바일 390 가로 스크롤 없음 (faq_open)",
+      "ok": true,
+      "detail": "{'docScrollWidth': 390, 'innerWidth': 390, 'offenders': []}"
+    },
+    {
+      "id": "mobile.touch_targets",
+      "name": "터치 요소 높이 38px 이상",
+      "ok": true,
+      "detail": "40"
+    },
+    {
+      "id": "mobile.console",
+      "name": "모바일 콘솔 에러 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "mobile.pageerror",
+      "name": "모바일 페이지 예외 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "slots.mock_mid_active",
+      "name": "모의 활성: 중간 팁 카드 노출",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.mock_mid_link",
+      "name": "중간 카드 링크·rel·대가성 문구",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.mock_mid_caption_size",
+      "name": "대가성 문구 11px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.mock_bottom_active",
+      "name": "모의 활성: 하단 배너 노출",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.mock_kit_active",
+      "name": "모의 활성: AI 진단기 배너 노출",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.order",
+      "name": "스텝 폼 → 중간 카드 → 결과 → 진단기 → 하단 배너 순",
+      "ok": true,
+      "detail": "[{'id': 'step-shell-gift', 'top': 594, 'bottom': 1112}, {'id': 'coupang-mid-slot', 'top': 1126, 'bottom': 1304}, {'id': 'result-gift', 'top': 1322, 'bottom': 1998}, {'id': 'paid-kit-slot', 'top': 4379, 'bottom': 4536}, {'id': 'coupang-banner-slot', 'top': 4536, 'bottom': 4690}]"
+    },
+    {
+      "id": "slots.mock_limits_hides_mid",
+      "name": "한도·세율표 탭에서는 중간 카드 숨김",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.console",
+      "name": "슬롯 활성 콘솔 에러 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "preview.og",
+      "name": "OG 이미지 previews/og.png (1200×630)",
+      "ok": true,
+      "detail": "(1200, 630) 136968b"
+    },
+    {
+      "id": "preview.landing_png",
+      "name": "스크린샷 previews/landing.png",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "preview.result_png",
+      "name": "스크린샷 previews/result.png",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "preview.inherit_result_png",
+      "name": "스크린샷 previews/inherit_result.png",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "preview.limits_png",
+      "name": "스크린샷 previews/limits.png",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "preview.mobile_landing_png",
+      "name": "스크린샷 previews/mobile_landing.png",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "preview.mobile_result_png",
+      "name": "스크린샷 previews/mobile_result.png",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "preview.slots_stacked_png",
+      "name": "스크린샷 previews/slots_stacked.png",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "preview.coupang_mid_card_png",
+      "name": "스크린샷 previews/coupang_mid_card.png",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "metrics": {
+    "passed": 80,
+    "total": 80
+  }
+}
