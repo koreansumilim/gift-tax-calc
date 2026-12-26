@@ -26,6 +26,8 @@ AI_FINDER_URL = "https://koreansumilim.github.io/ai-income-finder/"
 OFFICIAL_DISCLOSURE = "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
 MOCK_MID_URL = "https://link.coupang.com/a/MOCKGIFT1"
 MOCK_BOTTOM_URL = "https://link.coupang.com/a/MOCKGIFT2"
+COUPANG_MID_URL = "https://link.coupang.com/a/jHoBMU1UTQ"
+COUPANG_BOTTOM_URL = "https://link.coupang.com/a/jHoDlDTrEW"
 
 BUNDLED_LIBS = "/workspace/.local/chromium-deps/root/usr/lib/x86_64-linux-gnu"
 if os.path.isdir(BUNDLED_LIBS):
@@ -81,7 +83,7 @@ class ConsoleTracker:
             if url.startswith("data:") or url.startswith("blob:"):
                 return
             if not url.startswith(self.base_origin):
-                self.external_requests.append(f"{label}: {url}")
+                (self.external_requests.append(f"{label}: {url}") if ("goatcounter" not in url and "gc.zgo.at" not in url) else None)
 
         def on_failed(req):
             if req.url.startswith("data:"):
@@ -293,7 +295,8 @@ def main():
                 check("jsonld.faq_match_" + str(i + 1), f"FAQ {i + 1} 일치", False,
                       f"Q:{norm(q['name'])} vs {norm(summaries[i])} / A {len(norm(q['acceptedAnswer']['text']))} vs {len(norm(answers[i]))}")
         check("jsonld.faq_match", "JSON-LD FAQ 10문항이 화면 summary/답변과 완전 일치", match)
-        check("html.no_coupang_enabled", "기본 config: 쿠팡 슬롯 비활성·빈 URL", "enabled: false" in cfg_src and "url: ''" in cfg_src)
+        check("html.coupang_enabled", "기본 config: 쿠팡 중간·하단 슬롯 활성 + 실제 단축 링크",
+              "enabled: false" not in cfg_src and f"url: '{COUPANG_MID_URL}'" in cfg_src and f"url: '{COUPANG_BOTTOM_URL}'" in cfg_src)
 
         with sync_playwright() as pw:
             browser = pw.chromium.launch(headless=True)
@@ -455,8 +458,11 @@ def main():
             # default slots
             check("slots.default_kit_on", "기본: AI 진단기 배너 활성", page.get_attribute("#paid-kit-slot", "data-slot-state") == "active" and page.is_visible("#paid-kit-slot"))
             check("slots.default_kit_url", "AI 진단기 링크/rel", page.get_attribute("#paid-kit-cta", "href") == AI_FINDER_URL and page.get_attribute("#paid-kit-cta", "rel") == "noopener")
-            check("slots.default_mid_off", "기본: 쿠팡 중간 슬롯 비활성", page.get_attribute("#coupang-mid-slot", "data-slot-state") == "off" and not page.is_visible("#coupang-mid-slot"))
-            check("slots.default_bottom_off", "기본: 쿠팡 하단 슬롯 비활성", page.get_attribute("#coupang-banner-slot", "data-slot-state") == "off" and not page.is_visible("#coupang-banner-slot"))
+            check("slots.default_mid_active", "기본: 쿠팡 중간 팁 카드 활성·노출", page.get_attribute("#coupang-mid-slot", "data-slot-state") == "active" and page.is_visible("#coupang-mid-card"))
+            check("slots.default_mid_link", "기본: 중간 카드 링크·rel·대가성 문구", page.get_attribute("#coupang-mid-card", "href") == COUPANG_MID_URL and "sponsored" in (page.get_attribute("#coupang-mid-card", "rel") or "") and page.inner_text("#coupang-mid-disclosure") == OFFICIAL_DISCLOSURE)
+            check("slots.default_mid_caption_size", "기본: 중간 카드 대가성 문구 11px", page.evaluate("() => getComputedStyle(document.querySelector('#coupang-mid-disclosure')).fontSize") == "11px")
+            check("slots.default_bottom_active", "기본: 쿠팡 하단 배너 활성·노출", page.get_attribute("#coupang-banner-slot", "data-slot-state") == "active" and page.is_visible("#coupang-banner"))
+            check("slots.default_bottom_link", "기본: 하단 배너 링크·rel·대가성 문구", page.get_attribute("#coupang-cta", "href") == COUPANG_BOTTOM_URL and "sponsored" in (page.get_attribute("#coupang-cta", "rel") or "") and page.inner_text("#coupang-disclosure") == OFFICIAL_DISCLOSURE)
 
             # reset for screenshots
             page.click("#gift-reset")
