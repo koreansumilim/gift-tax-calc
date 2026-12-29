@@ -44,7 +44,7 @@ window.GIFT_TAX_CONFIG = {
     title: '세금 계산보다 먼저 가족 재산 현황과 증여 이력을 정리해 두면 좋아요',
     description: '부동산 등기·예금·증권 잔고를 한눈에 정리해 두면 10년 합산과 공제 한도를 확인할 때 훨씬 쉬워져요. 2027 한눈에 가계부 — 2027년 한 해의 수입·지출을 한눈에 정리하기 좋은 가계부예요.',
     ctaLabel: '가계부 살펴보기',
-    url: 'https://link.coupang.com/a/jHoBMU1UTQ',
+    url: 'https://link.coupang.com/a/jHoBMU1UTQ?subid=webtool',
     disclosure: '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.'
   },
 
@@ -57,7 +57,7 @@ window.GIFT_TAX_CONFIG = {
     description: '『국세청도 모르는 상속 증여의 기술』 — 절세 포인트와 신고 절차를 쉬운 말로 풀어낸 책',
     imageUrl: '',
     ctaLabel: '쿠팡에서 보기',
-    url: 'https://link.coupang.com/a/jHoDlDTrEW',
+    url: 'https://link.coupang.com/a/jHoDlDTrEW?subid=webtool',
     disclosure: '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.'
   }
 };

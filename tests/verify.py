@@ -26,8 +26,8 @@ AI_FINDER_URL = "https://koreansumilim.github.io/ai-income-finder/"
 OFFICIAL_DISCLOSURE = "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
 MOCK_MID_URL = "https://link.coupang.com/a/MOCKGIFT1"
 MOCK_BOTTOM_URL = "https://link.coupang.com/a/MOCKGIFT2"
-COUPANG_MID_URL = "https://link.coupang.com/a/jHoBMU1UTQ"
-COUPANG_BOTTOM_URL = "https://link.coupang.com/a/jHoDlDTrEW"
+COUPANG_MID_URL = "https://link.coupang.com/a/jHoBMU1UTQ?subid=webtool"
+COUPANG_BOTTOM_URL = "https://link.coupang.com/a/jHoDlDTrEW?subid=webtool"
 
 BUNDLED_LIBS = "/workspace/.local/chromium-deps/root/usr/lib/x86_64-linux-gnu"
 if os.path.isdir(BUNDLED_LIBS):

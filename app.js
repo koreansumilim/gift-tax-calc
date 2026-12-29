@@ -531,7 +531,7 @@
               '<p class="promo-desc">' + esc(cp.description || '') + '</p>' +
               '<p class="promo-disclosure" id="coupang-disclosure">' + esc(cp.disclosure || '') + '</p>' +
             '</div>' +
-            '<div class="promo-action"><a class="btn btn-primary" id="coupang-cta" href="' + esc(cp.url) + '" target="_blank" rel="noopener sponsored">' + esc(cp.ctaLabel || '보러 가기') + '</a></div>' +
+            '<div class="promo-action"><a class="btn btn-primary" id="coupang-cta" href="' + esc(cp.url) + '" target="_blank" rel="noopener sponsored" data-goatcounter-click="coupang:gift-tax-calc-bottom">' + esc(cp.ctaLabel || '보러 가기') + '</a></div>' +
           '</aside>';
       } else {
         cpSlot.hidden = true; cpSlot.setAttribute('data-slot-state', 'off'); cpSlot.innerHTML = '';
@@ -544,7 +544,7 @@
       if (cm.enabled && cm.url) {
         cmSlot.hidden = false; cmSlot.setAttribute('data-slot-state', 'active');
         cmSlot.innerHTML =
-          '<a class="tip-pick" id="coupang-mid-card" href="' + esc(cm.url) + '" target="_blank" rel="noopener sponsored">' +
+          '<a class="tip-pick" id="coupang-mid-card" href="' + esc(cm.url) + '" target="_blank" rel="noopener sponsored" data-goatcounter-click="coupang:gift-tax-calc-mid">' +
             (cm.kicker ? '<span class="tip-pick-kicker">' + esc(cm.kicker) + '</span>' : '') +
             '<span class="tip-pick-title">' + esc(cm.title || '') + '</span>' +
             '<span class="tip-pick-desc">' + esc(cm.description || '') + '</span>' +
